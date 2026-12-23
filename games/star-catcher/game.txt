@@ -1,0 +1,9 @@
+Name: Star Catcher
+Tagline: A small demo game. Swap it for yours.
+Color: #ffc933
+Score: 50
+
+Description:
+Stars fall, you catch them. Miss three and the game is over. It speeds up as your score climbs.
+
+This is a demo so you can see the site working. Delete the star-catcher folder when your own game is in.

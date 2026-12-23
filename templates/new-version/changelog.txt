@@ -1,0 +1,15 @@
+Title: Name of the update
+Date: 
+Download: 
+
+Added:
+- 
+
+Changed:
+- 
+
+Fixed:
+- 
+
+Removed:
+- 

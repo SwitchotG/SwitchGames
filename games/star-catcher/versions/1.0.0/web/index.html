@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star Catcher</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #10153a; overflow: hidden; }
+  canvas { display: block; width: 100%; height: 100%; object-fit: contain; touch-action: none; }
+</style>
+</head>
+<body>
+<canvas id="c" width="960" height="540"></canvas>
+<script>
+const VERSION = "1.0.0";
+const GOLD_STARS = false;
+const POINTER = false;
+const BASKET = 110;
+
+const canvas = document.getElementById("c");
+const ctx = canvas.getContext("2d");
+const W = canvas.width, H = canvas.height, FLOOR = H - 50;
+const sky = Array.from({ length: 60 }, () => [Math.random() * W, Math.random() * H, Math.random() * 1.6 + 0.4]);
+const keys = {};
+let x, stars, score, lives, wait, over;
+
+function reset() {
+  x = W / 2; stars = []; score = 0; lives = 3; wait = 0; over = false;
+}
+
+addEventListener("keydown", (e) => {
+  if (["ArrowLeft", "ArrowRight", " "].includes(e.key)) e.preventDefault();
+  keys[e.key.toLowerCase()] = true;
+  if (over && e.key === " ") reset();
+});
+addEventListener("keyup", (e) => { keys[e.key.toLowerCase()] = false; });
+addEventListener("blur", () => { for (const k in keys) keys[k] = false; });
+
+if (POINTER) {
+  const follow = (e) => {
+    const box = canvas.getBoundingClientRect();
+    const scale = Math.min(box.width / W, box.height / H);
+    x = (e.clientX - box.left - (box.width - W * scale) / 2) / scale;
+  };
+  canvas.addEventListener("pointermove", follow);
+  canvas.addEventListener("pointerdown", (e) => { if (over) reset(); follow(e); });
+}
+
+function star(cx, cy, r, turn, color) {
+  ctx.beginPath();
+  for (let i = 0; i < 10; i++) {
+    const a = turn + i * Math.PI / 5, d = i % 2 ? r * 0.48 : r;
+    ctx.lineTo(cx + Math.sin(a) * d, cy - Math.cos(a) * d);
+  }
+  ctx.closePath();
+  ctx.fillStyle = color;
+  ctx.fill();
+}
+
+function update(dt) {
+  if (keys.arrowleft || keys.a) x -= 640 * dt;
+  if (keys.arrowright || keys.d) x += 640 * dt;
+  x = Math.max(BASKET / 2, Math.min(W - BASKET / 2, x));
+
+  wait -= dt;
+  if (wait <= 0) {
+    const gold = GOLD_STARS && Math.random() < 0.15;
+    stars.push({ x: 40 + Math.random() * (W - 80), y: -30, gold, turn: Math.random() * 6,
+      speed: (gold ? 250 : 170) + Math.min(score * 4, 260) });
+    wait = Math.max(0.35, 0.95 - score * 0.012);
+  }
+  stars = stars.filter((s) => {
+    const before = s.y;
+    s.y += s.speed * dt;
+    s.turn += dt * 2;
+    if (before < FLOOR && s.y >= FLOOR && Math.abs(s.x - x) < BASKET / 2 + 14) {
+      score += s.gold ? 5 : 1;
+      return false;
+    }
+    if (s.y > H + 30) { lives--; return false; }
+    return true;
+  });
+  if (lives <= 0) over = true;
+}
+
+function text(t, px, py, size, align) {
+  ctx.font = "700 " + size + "px system-ui, sans-serif";
+  ctx.textAlign = align;
+  ctx.fillText(t, px, py);
+}
+
+function draw() {
+  ctx.fillStyle = "#10153a";
+  ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = "#6f7ac4";
+  for (const [sx, sy, r] of sky) ctx.fillRect(sx, sy, r * 2, r * 2);
+  for (const s of stars) star(s.x, s.y, s.gold ? 30 : 22, s.turn, s.gold ? "#ffc933" : "#f4f1ff");
+
+  ctx.fillStyle = "#ff6b4a";
+  ctx.beginPath();
+  ctx.moveTo(x - BASKET / 2, FLOOR);
+  ctx.lineTo(x + BASKET / 2, FLOOR);
+  ctx.lineTo(x + BASKET / 2 - 18, FLOOR + 36);
+  ctx.lineTo(x - BASKET / 2 + 18, FLOOR + 36);
+  ctx.fill();
+
+  ctx.fillStyle = "#ffffff";
+  text(String(score), 28, 54, 40, "left");
+  for (let i = 0; i < lives; i++) star(W - 36 - i * 38, 40, 14, 0, "#ff6b4a");
+  if (over) {
+    ctx.fillStyle = "rgba(10, 13, 38, 0.8)";
+    ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = "#ffffff";
+    text("Score " + score, W / 2, H / 2, 64, "center");
+    text(POINTER ? "Click or press Space to play again" : "Press Space to play again", W / 2, H / 2 + 50, 24, "center");
+  }
+}
+
+let last = performance.now();
+function frame(now) {
+  const dt = Math.max(0, Math.min((now - last) / 1000, 0.05));
+  last = now;
+  if (!over) update(dt);
+  draw();
+  requestAnimationFrame(frame);
+}
+reset();
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

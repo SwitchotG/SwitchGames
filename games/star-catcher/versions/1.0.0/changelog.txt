@@ -1,0 +1,7 @@
+Title: First release
+Date: 2026-12-15
+Download:
+
+Added:
+- Falling stars, three lives and a score
+- Keyboard controls

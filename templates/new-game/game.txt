@@ -1,0 +1,9 @@
+Name: My Game
+Tagline: One short sentence about the game
+Color: #3f7cff
+Score: 0
+
+Description:
+Write about your game here.
+
+Leave an empty line to start a new paragraph.
