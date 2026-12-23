@@ -1,0 +1,28 @@
+Title: Crazy and fun update
+Date: 2026-12-22
+Download: 
+
+Added:
+- 20 new cards
+- Treasure system: 2 Torn Map cards that together dig up 1 of 10 treasures every round
+- 10 new maps: Fault Line, Thunder Peak, Geyser Springs, Gravity Lab, Midnight Market, Sugar Rush, Laser Disco, Crumble Cake, Gift Factory, The Whirlpool
+- New map events: earthquakes, lightning, geysers, changing gravity, darkness, sugar rush, spinning lasers, crumbling floor, falling gifts, whirlpool
+- The new map effects also work in the map editor
+
+Changed:
+- No more maximum on health, damage, fire rate or other stats
+- Card effects stack in any order
+- Cards rebalanced
+- Bouncing bullets trigger their effects on every bounce
+- Poison is now a small share of the hit (25%)
+- Phoenix makes you invisible for 0.5 seconds instead of blocking
+
+Fixed:
+- Deadeye no longer cancels Buckshot
+- Bounces no longer cancel explosions
+- Freezes in the web skin editor
+- Graphics rebuilt during web matches, which could cause freezes
+
+Removed:
+- Cactus Skin card
+- Cactus plants on the maps
