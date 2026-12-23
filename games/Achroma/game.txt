@@ -1,0 +1,9 @@
+Name: Achroma
+Tagline: Explore the galaxy with this game !
+Color: #3f7cff
+Score: 80
+
+Description:
+A game where you need to deliver the galaxy from the evil !
+
+Leave an empty line to start a new paragraph.
