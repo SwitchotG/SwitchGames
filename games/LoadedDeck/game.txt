@@ -1,0 +1,12 @@
+Name: LoadedDeck
+Tagline: A game with rounds and playstyle
+Color: #3f7cff
+Score: 100
+
+Description:
+A game with rounds where you need to survive and kill your oponents in a 3d arena.
+-Custom arena
+-Custom rounds
+-ect..
+
+Leave an empty line to start a new paragraph.
