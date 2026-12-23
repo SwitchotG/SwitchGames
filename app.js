@@ -120,7 +120,9 @@
 
   function topBar(onGamePage) {
     return h("nav", { class: "bar wrap", "aria-label": "Site" },
-      h("a", { class: "site-name", href: "#/" }, site.title),
+      h("div", {},
+        h("a", { class: "site-name", href: "#/" }, site.title),
+        onGamePage && site.subtitle && h("p", {}, site.subtitle)),
       onGamePage && h("a", { href: "#/" }, "All games"));
   }
 
@@ -182,6 +184,7 @@
       h("header", {}, topBar()),
       h("main", { class: "wrap library" },
         h("h1", {}, site.title),
+        site.subtitle && h("p", { class: "subtitle" }, site.subtitle),
         cards.length ? [
           h("label", { class: "sr-only", for: "search" }, "Search games"),
           input,

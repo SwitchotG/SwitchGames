@@ -1,0 +1,15 @@
+Title: First release
+Date: 2026-12-22
+Download: 
+
+Added:
+- 
+
+Changed:
+- 
+
+Fixed:
+- 
+
+Removed:
+- 

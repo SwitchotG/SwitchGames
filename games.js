@@ -1,6 +1,7 @@
 // Made automatically from the games folder. Changes here are overwritten.
 window.SITE = {
-  "title": "Our AI Games",
+  "title": "SwitchGames",
+  "subtitle": "Games made with AI",
   "games": [
     {
       "id": "star-catcher",

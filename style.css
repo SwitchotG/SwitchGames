@@ -152,6 +152,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* Game list, the home page */
 .library { padding-block: 2rem 6rem; }
+.bar p { font-size: 0.95rem; }
+.library .subtitle { margin: -1rem 0 1.75rem; font-size: 1.35rem; font-weight: 600; }
 .library h1 { font: 400 clamp(2.25rem, 6vw, 4rem)/1.05 var(--display); margin-bottom: 1.75rem; }
 #search {
   display: block;
