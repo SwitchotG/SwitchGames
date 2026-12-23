@@ -1,0 +1,22 @@
+Title: Version 1.2.0
+Date: 2026-12-22
+Download: 
+
+Added:
+- Full mode: 22 new, larger map layouts with walls, buildings and hidden spawns
+- Flat / Full choice in the lobby
+- Kill leaderboard between rounds on full maps, with 3 players or more
+- Map editor: start from a copy of any of the 44 maps
+- Map editor: House piece, and blocks at any angle
+
+Changed:
+- Bots find their way around walls on large maps
+- Storm and events adjusted to the size of the map
+- Map editor: bigger maps, up to 500 pieces
+- On crumbling maps, walls now fall with the floor
+
+Fixed:
+- The lobby no longer goes off the screen with 8 players
+
+Removed:
+- 
