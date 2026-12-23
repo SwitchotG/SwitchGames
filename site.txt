@@ -1,1 +1,2 @@
-Title: Our AI Games
+Title: SwitchGames
+Subtitle: Games made with AI

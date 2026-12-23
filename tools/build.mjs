@@ -170,14 +170,18 @@ function readGame(id) {
 function build() {
   warnings = [];
   const siteFile = path.join(ROOT, "site.txt");
-  const titleLine = fs.existsSync(siteFile) && readLines(siteFile).find((l) => /^\s*title\s*:/i.test(l));
-  const title = (titleLine && titleLine.replace(/^\s*title\s*:/i, "").trim()) || "Our Games";
+  const site = {};
+  for (const line of fs.existsSync(siteFile) ? readLines(siteFile) : []) {
+    const [, key, value] = /^\s*(title|subtitle)\s*:\s*(.*)$/i.exec(line) || [];
+    if (key) site[key.toLowerCase()] = value.trim();
+  }
+  const { title = "Our Games", subtitle = "" } = site;
   const games = list(path.join(ROOT, "games")).dirs.map(readGame)
     .sort((a, b) => b.score - a.score || natural(a.name, b.name));
 
   fs.writeFileSync(path.join(ROOT, "games.js"),
     "// Made automatically from the games folder. Changes here are overwritten.\n" +
-    "window.SITE = " + JSON.stringify({ title, games }, null, 2) + ";\n");
+    "window.SITE = " + JSON.stringify({ title, subtitle, games }, null, 2) + ";\n");
   return games.length;
 }
 

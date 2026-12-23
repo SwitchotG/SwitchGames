@@ -54,7 +54,7 @@ Double-click `Preview.bat`, not `index.html`: some previews and browsers block g
 
 ## Good to know
 
-- **Site name:** change it in `site.txt`.
+- **Site name and the line under it:** change them in `site.txt`.
 - **Dates** are written year-month-day, like `2027-01-31`.
 - **An `.exe` over 100 MB** can't go in the folder. In your repository, open **Releases**, create a release, attach the `.exe`, and paste its link after `Download:` in `changelog.txt`.
 - **If the `.exe` needs other files next to it,** as Unity games do, put them all in one `.zip` and use that instead.
