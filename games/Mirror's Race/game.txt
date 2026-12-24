@@ -1,0 +1,9 @@
+Name: Mirror's Race
+Tagline: Parkour racing game
+Color: #3f7cff
+Score: 0
+
+Description:
+Write about your game here.
+
+Leave an empty line to start a new paragraph.
