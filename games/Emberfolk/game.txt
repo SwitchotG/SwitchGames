@@ -1,0 +1,9 @@
+Name: Emberfolk
+Tagline: A game about surviving in the wild and creating a village
+Color: #3f7cff
+Score: 50
+
+Description:
+A game about surviving in the wild and creating a village
+
+Leave an empty line to start a new paragraph.
