@@ -1,0 +1,10 @@
+Title: Scores again
+Date: 2026-12-29
+
+Changed:
+- One clear rule for every card that repeats: "Scores again" repeats all that a card scores, its chips, mult and extras. What it does when flipped, like stealing coins, and its Use never repeat.
+- This goes for the Door Kicker, Curtain Caller, Gravedigger, Herald, Snail Rider and the horn. Repeats add up, and Snowball and Avalanche grow each time.
+- Door Kicker, Curtain Caller, Herald and Horn Blower are rarer, because they are much stronger now.
+- What a card does when flipped, like the purse, has its icon on the right side of the card. What it scores stays on the left.
+- Glutton, Slinger, Squeezer, Trainer and Sharpener now act on the card to their right: flip another card first, then use them on it. The first three can still save you when that card takes you over the limit.
+- Goals from round 6 on are a little higher.
