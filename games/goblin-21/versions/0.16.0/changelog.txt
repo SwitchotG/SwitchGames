@@ -1,0 +1,15 @@
+Title: Tarot cards and a new balance
+Date: 2026-12-29
+
+Added:
+- Tarot cards: the cards that improve, copy or banish your cards are now called that. They come in the Tarot Cards Pack, and now and then in the shop.
+
+Changed:
+- Totals past 21 are a Bullseye too when a Toll Keeper raises the limit.
+- Endless starts gently and climbs faster and faster, so a winning deck gets a few rounds.
+- Every Use card works while the hand hangs over the limit.
+- Your deck can be banished down to nothing. The minimum of 5 cards is gone.
+- Numbers show every digit up to 12 of them, then turn into 1.4e12.
+- Using a Tarot card no longer counts as a Banish for the Junk Dealer, Tombstone Carver and Undertaker.
+- 34 cards are rebalanced, most of them stronger. Comeback Kid, Sharpener, Ringleader, Drill Sergeant and Nursemaid are weaker. Table Flipper and Safety Net are more common.
+- Goals from round 6 on are a little lower.
