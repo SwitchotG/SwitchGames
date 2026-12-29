@@ -1,0 +1,16 @@
+Title: Marks and bigger goals
+Date: 2026-12-29
+
+Added:
+- Cards show what happened to them: tattoos, training, sharpening, growth, cracks and more
+- Drag your cards into any order in the shop
+- All coins you earn fly to your coins
+
+Changed:
+- Higher goals. The last one is now 100,000
+- Each reroll in a shop costs 1 coin more than the last
+- Junk Dealer pays for up to 3 banished cards a round
+- With a Squinter, 20 is gold on the bar too
+
+Fixed:
+- Endless coins in the shop from banishing cards
