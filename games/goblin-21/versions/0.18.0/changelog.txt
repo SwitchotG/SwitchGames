@@ -1,0 +1,7 @@
+Title: Discards
+Date: 2026-12-29
+
+Changed:
+- Second chances are now called discards, and you can use one at any point in a hand, not only over the limit.
+- Discards have a new look: red, with an upside-down hand.
+- Talent Scout also works on booster packs: no Medal Maker or Purse Maker in Tarot packs, and no medals or purses on cards in Plain Cards Packs.
