@@ -1,0 +1,11 @@
+Title: Starting gangs
+Date: 2026-12-29
+
+Added:
+- Starting gangs: pick one of three before each run, out of seven. Each has its own deck and twist, and you see its deck before you choose.
+- Every card says what it is under its name: Plain card, Card, Passive or Tarot.
+
+Changed:
+- The last goal is 12,000, and the endless goals start a little higher.
+- Trainer works on any card, not only plain ones.
+- Each Table Flipper works once per hand. Using one no longer blocks another copy.
