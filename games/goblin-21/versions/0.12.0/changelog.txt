@@ -1,0 +1,11 @@
+Title: Bigger Bullseyes
+Date: 2026-12-29
+
+Changed:
+- A Bullseye doubles the score of the hand and pays 3 coins instead of 1
+- Passives have a row of their own in the shop, with room for five
+- Passives are no longer offered when you banish or improve a card
+- Higher goals from round 3 on
+
+Fixed:
+- A left click on a passive in the shop now always offers to sell it, even if the mouse moves a little
