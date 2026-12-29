@@ -1,0 +1,10 @@
+Title: Better packs and a new Hoodwinker
+Date: 2026-12-29
+
+Changed:
+- Goblin packs are now Plain Cards Packs, and each card in them has 3 extras instead of 1
+- The other pack is now called Bought Cards Pack
+- The art of a pack shows how many cards are inside and how many you may keep
+- The Hoodwinker no longer hides a card or reshuffles: the second card of each hand gives no chips and has no effect
+- All cards are worded the same way
+- Higher goals from round 7 on
