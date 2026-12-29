@@ -1,0 +1,17 @@
+Title: 3D booster packs
+Date: 2026-12-29
+
+Added:
+- Booster packs are real 3D packs, torn open with blank white cards sticking out. They turn towards the mouse and shake when opened.
+- Point at any boss on the round path to see what it does.
+
+Changed:
+- The Squinter now makes 19 a Bullseye too, along with 20 and 21.
+- The shop can offer goblins you already have, so you can collect copies. Passives you own still stay out.
+- Keyword boxes open on the side away from the card.
+
+Fixed:
+- 
+
+Removed:
+- 
