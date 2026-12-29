@@ -1,0 +1,20 @@
+Title: Lift your cards
+Date: 2026-12-29
+
+Added:
+- Wherever you choose cards, they now lie in a row like in the shop: drag to move them, click to lift one, click again to put it back. A button beside the lifted card does the rest.
+- The cards of the draw and discard piles can be lifted and moved too.
+
+Changed:
+- When you may pick two cards from a pack, lift both and take them together.
+- Cards that grow from scoring grow first and then count, so the Trophy Wall already works on your first Bullseye. Same for Tightrope Walker, Snowball, Avalanche and Hot Streak.
+- Endless goals climb steadily instead of exploding.
+- Booster packs have the shape of a card, seen from the front.
+- Passives in the shop always lie in the middle of their zone.
+- Round 11 asks for 4500.
+
+Fixed:
+- Long descriptions no longer cover the card they belong to.
+
+Removed:
+- 
