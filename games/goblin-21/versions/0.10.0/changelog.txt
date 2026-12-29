@@ -1,0 +1,20 @@
+Title: Packs, endless mode and bigger numbers
+Date: 2026-12-29
+
+Added:
+- Two booster packs in every shop: number goblins with a random extra, or cards that act when picked
+- Endless mode after winning round 12
+- Sell passives in the shop: click one
+- Five new cards that improve a card in your deck
+
+Changed:
+- You can own 5 passives
+- Cards you own no longer appear in the shop
+- Rarity now matches a card's strength and sets its price and how often it appears
+- Chips are numbers on blue, mult is numbers on red
+- What happened to a card shows as stacking icons, explained in its description
+- Copies keep everything that happened to the original
+- New goals for all rounds, and some card numbers
+
+Removed:
+- The limit on scores
