@@ -1,0 +1,5 @@
+Title: Bigger packs
+Date: 2026-12-29
+
+Changed:
+- Booster packs in the shop are as big as the cards beside them.
