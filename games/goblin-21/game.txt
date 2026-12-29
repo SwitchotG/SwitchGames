@@ -1,0 +1,11 @@
+Name: Goblin 21
+Tagline: A roguelike inspired by blackjack, full of goblins
+Color: #8fbf4d
+Score: 0
+
+Description:
+Flip goblins and stop before you go over 21. Your cards score chips × mult, and each round asks for more. Miss a target and the run is over.
+
+Between rounds, spend your coins on new goblins and passives, or banish the weak ones. Every third round a boss changes the rules.
+
+Click the deck to flip and the discard pile to stop. Click a glowing card to use it, and right-click a pile to look through it.

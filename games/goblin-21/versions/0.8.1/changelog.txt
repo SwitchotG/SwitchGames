@@ -1,0 +1,7 @@
+Title: First release
+Date: 2026-12-29
+
+Added:
+- 12 rounds and 6 bosses
+- 123 cards, all shown in the compendium
+- Second chances when you go over 21
