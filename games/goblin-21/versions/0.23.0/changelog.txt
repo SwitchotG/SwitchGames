@@ -1,0 +1,29 @@
+Title: Weight, Load and 43 new cards
+Date: 2026-12-30
+
+Added:
+- 43 new cards. Some to look for: Volcano, Giant Mushroom, Greedy Idol, Mouse King, Band Leader, Loan Shark, Woodcutter, Echo Cave and Haunted House.
+- Riddle Troll, one of them, has a new mini-game: is the next card higher or lower?
+- Debt, a second curse. Loan Shark gives you 7 coins and leaves it in your deck.
+- Cards with a number sometimes come with a random plate in the shop.
+- A menu with settings, the compendium and a way to quit. Hold R to start a new run.
+- Badges on a card show what another card has done to it.
+
+Changed:
+- Clear names: a card's number is its Weight, and the bar that must not go over 21 is your Load. A card that is neither plain nor a curse is Special, and an extra on a card is a Plate.
+- Dragon eats the card to its right and multiplies more with every meal. It gets bigger, too.
+- War Drummer shows the next 3 cards. Put any on the bottom and the rest in any order.
+- Bouncer throws the card to its right back into the draw pile. Seer shows 3 cards.
+- New effects for Runt, Bomber, Brewer, Straggler, Tagalong, Daredevil, Hermit, Sweeper, Packrat, Goblin Caller, Blacksmith, Grand Finale, Shark Harbour, Circus, Army Camp, Bean Field and Nursery.
+- Higher goals from round 4 on.
+- The score only catches fire when it is well above the goal.
+- Cards on the table are as big as in the shop. Point at a card to see its Use button. Buy and Use sit on the lower edge of the card.
+- New looks for foil and gold cards.
+- Cards that grow, and effects that are going on, show it on the card.
+
+Fixed:
+- Buying a card whose button lay over the discard pile skipped the shop.
+- A Tarot card without any card to work on can be put away again.
+
+Removed:
+- Slinger, because Bouncer now does its job, and Tumbler.
