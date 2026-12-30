@@ -1,0 +1,17 @@
+Title: Friends and stars
+Date: 2026-12-29
+Download: 
+
+Added:
+- Six scientists crashed on far planets. Help them, and they move to your home
+- Your crew always wishes for something: give it by hand, or let belts bring it to an order desk. Every request makes one of your skills a little better, without an end
+- Five stars on every mining planet. All five give you a tiny copy of that planet
+- Smog pipes: break them with a spin, and the sky clears up
+- Engineer's goggles (X): see power, water, wind and problems right on your machines
+- Healing you can see: waves of light, swaying grass, rain, and big moments that show your whole planet
+
+Changed:
+- Mining and building feel better: climbing notes, blocks that drop into place, items that fly into your bag
+- The last grey spots are easy to find, and nature heals the very last ones by itself
+- One windmill can no longer run a whole factory late in the game. The core engine and steam engine are about twice as strong
+- Your planets from 0.1 and 0.2.0 still work

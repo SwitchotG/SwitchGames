@@ -1,0 +1,19 @@
+Title: Living planets
+Date: 2026-12-29
+Download: 
+
+Added:
+- Planet types that mix: mushroom forests, floating islands, windy, icy, jelly, caves, starry nights and rivers
+- A lost animal on every mining planet. Free it, bring it home and build the home it likes: it leaves presents
+- A river around your home. Water flows and foams around everything you put in it
+- New power: hand crank, waterwheel, core engine and steam engine
+- New machines: sorter, splitter, oven, crusher, pump and pipes
+- Gold runs: race the clock on courses you already beat and win decorations
+- Teleport to ore islands you reached before (G)
+- Calm music that never repeats and gains instruments while your planet heals
+- A smooth flight when you travel to another planet
+
+Changed:
+- Windmills only work high up, standing sideways and facing the wind. Bring their power down with shafts and gearboxes
+- Jump courses keep getting harder on far planets, and far planets are bigger
+- Your planet from 0.1 still works
