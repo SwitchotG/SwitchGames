@@ -1,0 +1,9 @@
+Title: VS mode
+Date: 2026-12-30
+
+Added:
+- VS mode: play against a friend. Two normal rounds with their shops, then a fight where the lower score loses health.
+- Online room: both play at the same time. Send your friend the link or the 5-letter code.
+- Challenge: play first, then send a link. Your friend gets the same gangs, shops and luck and tries to beat your scores.
+- Both start with 10 health. A missed goal costs 1, a lost fight 2 or more, and twice the score hurts double.
+- A rematch button after online matches.
