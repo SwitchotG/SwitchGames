@@ -1,0 +1,17 @@
+Title: Phones
+Date: 2026-12-29
+
+Added:
+- Goblin 21 works on phones and tablets. Tap to play. Hold a finger on a card to read it, and on a pile to look into it.
+- On a touch screen descriptions and buttons are larger. In the shop, tap a card to read it and its price to buy it.
+- On a phone the game fills the screen, and asks you to turn the phone if you hold it upright.
+- A button under the right pile skips to the score while a hand is being counted.
+
+Changed:
+- Tarot packs lay five cards of your deck under the Tarot cards. Select a card below, then use a Tarot card on it. The five stay the same for the whole pack.
+- Tarot cards have shorter texts.
+- Tarot cards turn up in the shop more than twice as often.
+- Twins can no longer copy passives.
+- Picking a gang shows only its base deck. Anything random comes after you have picked.
+- The Fortune Tellers open a Tarot pack and pick 2 of 5. The Patched and The Loners open a Plain Cards Pack. The Misfits visit the shop with 10 coins before round 1.
+- Endless goals climb much faster after round 30, up to ∞ in round 52.
