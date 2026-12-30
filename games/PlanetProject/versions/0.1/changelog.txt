@@ -1,0 +1,16 @@
+Title: First version
+Date: 2026-12-29
+Download: 
+
+Added:
+- A round home planet made of blocks, with trees to cut, ground to dig and room to build
+- Mining planets, each with its own ore, and 13 kinds of jump challenge that get harder further away
+- A ship you build out of real blocks, and boosters made from the last planet's ore
+- Pickaxes, axes and shovels, with a glowing weak spot that makes mining faster
+- Belts, shafts, cogs, gearboxes, windmills, drills, saws and machines that craft for you
+- Healing: bring your planet back to life, then let it grow up to 4 times
+- Moons, and a moon cannon with a barrel you build yourself
+- A drawing table: make the ship's blueprint or draw your own buildings
+- A recipe book you can search and scroll
+- First person and third person view
+- A main menu with your own planet turning behind it

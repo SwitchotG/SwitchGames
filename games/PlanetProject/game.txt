@@ -1,0 +1,13 @@
+Name: Planet Project
+Tagline: Turn a dead little planet into your cozy home
+Color: #d9a441
+Score: 0
+
+Description:
+Humans polluted the whole universe. You are a scientist with a backpack, one grey little planet, and time. Make it your home.
+
+Gather wood and ash, build a workbench, then a ship out of real blocks. Fly to other planets, cross jump courses that get harder the further you go, and bring back ores that exist nowhere else.
+
+Build belts, shafts, gearboxes and windmills to automate what is slow by hand. Heal the ground until grass and trees come back, let the planet grow bigger, and shoot yourself to its moons with a cannon you build yourself.
+
+No enemies and no danger: just building, jumping and a planet that slowly gets beautiful. Play with keyboard and mouse.
