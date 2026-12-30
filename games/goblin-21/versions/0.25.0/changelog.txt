@@ -1,0 +1,14 @@
+Title: Growth and plates
+Date: 2026-12-30
+
+Added:
+- While you use a ticket in the shop, click the pile beside the cards to see your whole deck.
+
+Changed:
+- What a card has grown by itself has its own look: a round badge with a green arrow. Square plates are only for plates.
+- Bean Field now gives the first card of a scored hand +1 chip per card on the table, for the whole run. It is a foil card now.
+- Blacksmith says that it takes growth as well as plates.
+
+Fixed:
+- Amounts of 1,000 or more in a pop-up have their blue or red background again.
+- On phones, the keywords of a card with everything on it stuck out over the top of the screen.
