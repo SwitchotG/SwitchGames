@@ -1,0 +1,19 @@
+Title: Tickets and places
+Date: 2026-12-29
+
+Added:
+- Tarot cards are tickets. The stub tears off when you use one.
+- Booster packs are sealed pouches that you tear open.
+- Right-click a card to see it large, with its keywords explained. On a phone, hold a finger on it.
+- Everything for sale wears a price tag.
+
+Changed:
+- Full-picture cards have a thin frame, with their number in both corners.
+- Passives are now called environments, and all 41 have become places with new names. They do the same as before.
+- The shop has a new layout. Click its draw pile to reroll, and its discard pile to go on to the next round.
+- To buy something, select it and press Buy.
+- Booster packs open inside the shop, and the shop's cards wait on the draw pile meanwhile.
+- Cards to choose from are as large as the cards in the shop.
+- Descriptions are larger and on light paper, and show the rarity of the card.
+- The icons on a card with extras are spread over its picture.
+- Cards fly to their new place when they move.
