@@ -1,0 +1,22 @@
+Title: Enchantments and curses
+Date: 2026-12-30
+
+Added:
+- Five enchantments from new Tarot cards: Ghost, Frozen, Slimy, Burning and Electric. A card can have one, and it changes the look of the whole card.
+- Curses, bad cards that end up in your deck. The first is Ashes, which Burning cards leave behind.
+- Three cards with a mini-game played inside the card: Rotten Eggs, Fishing Hole and Three Cups.
+- Many new cards, such as Raccoon, Leapfrog Toad, Boomerang, Wishing Well, Fortune Cookie, Treasure Map, Hungry Pit and Crossroads.
+
+Changed:
+- A discard now drops only the cards you choose. The rest stay and count as if they had just been flipped.
+- Each card scores everything on its own turn, first chips and +mult, then ×mult. The order of your cards matters more.
+- Extras on a card add up in colored plates: chips, mult and scoring again on the left, coins on the right.
+- Goblin King, Night Owl, Treasure Hunter, Mirror Goblin, Cannoneer, Toll Bridge, Spyglass Hill, Archery Range and Trophy Hall have new effects.
+- Select a card on the table to get its Use button.
+- The shop has a clearer layout, and its piles say what they do.
+- Right-click a pile to lay out its cards in the free space.
+
+Removed:
+- The Bullseye. Reaching 21 exactly is no longer special.
+- Starting gangs. Every run starts with the cards 1 to 10.
+- 17 older cards that new ones replace, among them the Archer.
