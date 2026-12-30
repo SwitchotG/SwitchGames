@@ -156,6 +156,10 @@ function readGame(id) {
     .map((f, i) => ({ src: link(path.join(imageDir, f)), alt: name + ", picture " + (i + 1) }));
   if (!images.length) warn(dir, "there are no pictures in images/.");
 
+  // The small picture in the game list. Without a cover it is the first picture.
+  const coverFile = list(dir).files.find((f) => IMAGE.test(f) && /^cover\./i.test(f));
+  const cover = coverFile ? { src: link(path.join(dir, coverFile)), alt: name + ", cover" } : undefined;
+
   const versionDir = path.join(dir, pick(dirs, "versions") || "versions");
   const versions = [];
   for (const v of list(versionDir).dirs) {
@@ -164,7 +168,7 @@ function readGame(id) {
   }
   if (!versions.length) warn(dir, "there are no versions yet.");
 
-  return { id, name, tagline: info.tagline || "", color, score, description: info.description, images, versions };
+  return { id, name, tagline: info.tagline || "", color, score, description: info.description, cover, images, versions };
 }
 
 function build() {

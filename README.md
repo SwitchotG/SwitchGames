@@ -6,7 +6,7 @@ A website for your games, hosted free on GitHub Pages. You add folders, and GitH
 
 1. Copy `templates/new-game` into `games`, and rename the copy, for example `games/space-race`. This name is used in the game's link.
 2. Open `game.txt` and fill in the name, tagline, colour, score and description.
-3. Put pictures in `images`. `1.png` comes first and is the cover.
+3. Put pictures in `images`. `1.png` comes first and is the cover. To show another picture in the game list, put a `cover.png` next to `game.txt`.
 4. In `versions/1.0.0`, put the web game in `web`, put the `.exe` next to `changelog.txt`, and fill in `changelog.txt`.
 5. Upload to GitHub.
 

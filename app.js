@@ -135,9 +135,10 @@
     document.title = site.title;
     const cards = games.map((game) => {
       const latest = game.versions[0];
+      const cover = game.cover || game.images[0];
       return paint(h("a", { class: "card", href: gameLink(game) },
         h("div", { class: "card-cover" },
-          game.images[0] ? picture(game.images[0], { loading: "lazy" }) : h("div", { class: "missing" }, "No picture yet")),
+          cover ? picture(cover, { loading: "lazy" }) : h("div", { class: "missing" }, "No picture yet")),
         h("div", { class: "card-text" },
           h("h3", {}, game.name),
           game.tagline && h("p", {}, game.tagline),
