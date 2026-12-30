@@ -1,0 +1,14 @@
+Title: Recharge
+Date: 2026-12-30
+
+Added:
+- A Select all button beside Discard. With every card selected, it unselects them.
+- A card whose Use cannot work right now keeps its button, which is grey and says "Can't use".
+- A Frozen card is covered in ice once you have used Freeze.
+
+Changed:
+- Electric: this card's Use works twice. Before, the card to the right scored again.
+- Storm Caller only works on cards that a second Use can help, and only appears when you have one. Cards that a lifted ticket cannot work on turn dark.
+
+Fixed:
+- Frozen cards no longer stay on the table when a new round starts.
