@@ -1,0 +1,16 @@
+Title: Tickets
+Date: 2026-12-30
+
+Added:
+- The pop-up of a card says in which version the card was added or last changed.
+
+Changed:
+- Tarot cards are now called Tickets, and their pack is the Ticket Pack.
+- A ticket says if it adds a Plate or an Enchantment. Its stub shows the very plate you get, or a small card in the colours of the enchantment.
+- The pop-up of a card tells apart what comes from its Plates, from its Enchantment and from its own growth.
+- The score catches fire during the count, as soon as it is well above the goal.
+- Parrot comes out of its pile right when another card grows.
+
+Fixed:
+- Amounts of mult after "plus", as on Dragon and Goblin King, have a red background too.
+- The keywords of a card with many plates ran off the screen.
