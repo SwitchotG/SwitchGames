@@ -1,0 +1,30 @@
+Title: Coins, slot machines and legendary cards
+Date: 2026-12-31
+
+Added:
+- Legendary cards with a living frame: Moon Goblin, World Eater, Clock Goblin, Golden Toad, Puppet Master, Giant, Storm Witch and World Tree
+- Purple: it multiplies your whole round score, earlier hands too
+- Interest: +1 coin per 5 coins you have when you win a round, up to +5
+- Slot machines: Coin, Ticket and Land Machine, and the Giga Slot Machine with all three
+- Candle, Pickpocket, Toolbox, Money Goose, Coin Cannon, Moneylender
+- Gold Mine, Fountain, Mint, Treasure Vault
+- Tickets: Auctioneer, Counterfeiter, Gilder
+- New keyword: Grow, for everything a card keeps for the whole run
+- VS: a backup connection for online rooms when your networks block a direct one
+
+Changed:
+- Nearly every card does more, and strong combos are allowed
+- Rotten Eggs and Fishing Hole bring many kinds of prizes
+- The shop does not show the same cards again and again
+- Cards that acted on the card to their right now let you choose a card
+- Shrinker: −3 Load right when it is flipped, no Use needed
+- Old Cheese is really discarded, and grows by 1 more each time
+- Greedy Idol says when its ×3 counts, and shows the total for this hand
+- Higher goals to match
+
+Fixed:
+- VS: online rooms could not connect any more
+
+Removed:
+- Every card that did something when you bust
+- About 30 weak or dull cards, and the Riddle Troll
