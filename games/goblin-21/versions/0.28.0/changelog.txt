@@ -1,0 +1,41 @@
+Title: Slot machines gone wild
+Date: 2026-12-31
+
+Added:
+- Legendary cards take over the whole screen when they score: a falling moon, giant jaws, a stomping foot and six more
+- Slot machines: press Roll as often as you like. Every press adds its own row on top of the others
+- Wins that come close together get a wilder and wilder celebration
+- Rectangles at the top of a slot machine count what it has paid and what your rolls cost
+- Feather Seller, a ticket: −1 Weight
+- Balloon Seller, a hologram ticket: −3 Weight
+- The Virus, a legendary card: ×1 mult, plus 0.5 per Virus in your deck. It copies itself every time it is flipped
+- Environment Pack: pick 1 or 2 environments. In the shop, and in slot machines
+
+Changed:
+- Click the draw pile as fast as you like: the clicks are kept, and the cards come quickly one after another
+- Hold the draw pile (or the space bar) to keep drawing until no card is left, you go over the limit or have to choose
+- On phones a button under the draw pile shows what is in it
+- Coins burst out and rush home together: many take no longer than one
+- When a slot machine breaks, the rows that still turn are cancelled and their coins come back
+- Ghost cards are see-through
+- Gilded cards throw their coins each time they score
+- Moon Goblin: +^0.03 per card to its right, an exponent on your whole round score. Exponents are black
+- Slot machines pay Ticket Packs and Environment Packs. Press Cash out to open them one after another, also when the machine is broken
+- The Coin, Ticket and Land Machines only roll their own reward and a skull
+- Slot machines win packs more often: 1 in 5 rolls for a Ticket Pack, 1 in 7 for an Environment Pack
+- The rectangles of a slot machine always show on its card, and empty when you cash out
+- Nursery is now legendary, with a new picture
+- Conductor: +2 mult per card to its right, no longer to its left
+- The picture of the Strange Potion shows the enchantment in the bottle
+- Toll Bridge: going over the limit now costs 1 coin per point, and the limit rises to fit for that hand
+- Nursery lights up when it takes the Weight of a card
+- Auctioneer is now a hologram
+- The pop-ups of Rotten Eggs and Fishing Hole list their prizes
+- The game is half as big to download and draws its cards faster
+
+Fixed:
+- The picture of Purse Maker shows +2
+- The plate of Purse Maker on a card shows the coins it really gives
+
+Removed:
+- 
