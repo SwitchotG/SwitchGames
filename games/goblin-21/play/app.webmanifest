@@ -1,0 +1,12 @@
+{
+  "name": "Goblin 21",
+  "short_name": "Goblin 21",
+  "id": "./",
+  "start_url": "./",
+  "scope": "../",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#14100c",
+  "theme_color": "#14100c",
+  "icons": [{ "src": "icon.png", "sizes": "180x180", "type": "image/png" }]
+}

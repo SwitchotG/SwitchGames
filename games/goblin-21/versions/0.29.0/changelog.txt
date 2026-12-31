@@ -1,0 +1,19 @@
+Title: Omens
+Date: 2026-12-31
+
+Added:
+- Skip a round: leave out the next round and its shop, and get an Omen Pack. Not before a boss, and only with an environment
+- The Omen Pack, a black pack that is never for sale: pick 1 of 2 Omens
+- 9 Omens, single-use cards on marbled ink. Eight work on an environment, The Soul gives you a random legendary card
+- Environments can be enchanted: Negative (+1 environment limit), Astral (purple), Eclipsed (power) and Greedy (coins)
+- iPhone: swipe up to hide the bar of Safari. Added to the Home Screen, the game opens without any bar, always in its newest version
+
+Changed:
+- The discard pile of the shop lies above the draw pile and only shows its cards. The arrow on the right starts the next round
+- In the shop on a phone: drag a card to buy it. Tap a card to read it, and tap beside it to put it back
+
+Fixed:
+- 
+
+Removed:
+- 

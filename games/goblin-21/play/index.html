@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Goblin 21</title>
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="manifest" href="app.webmanifest">
+  <style>body { margin: 0; background: #14100c; color: #f3e9d2; font: 18px Georgia, serif; } p { text-align: center; margin-top: 35vh; } a { color: inherit; }</style>
+</head>
+<body>
+  <!-- What the icon on the Home Screen opens: always the newest version. games.js is the site's own list. -->
+  <script src="../../../games.js"></script>
+  <script>
+    var game = window.SITE && SITE.games.find(function (g) { return g.id === "goblin-21"; });
+    var newest = game && game.versions.find(function (v) { return v.web; });
+    if (newest) location.replace("../../../" + newest.web);
+    else document.body.innerHTML = '<p>The game was not found.<br><a href="../../../">All games</a></p>';
+  </script>
+</body>
+</html>
