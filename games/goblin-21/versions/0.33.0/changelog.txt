@@ -1,0 +1,14 @@
+Title: Open It Now
+Date: 2027-01-02
+
+Changed:
+- VS: share a seed with a friend, each play it on your own, then swap result codes to see who wins.
+- Nothing you win waits in the shop anymore. It opens right away.
+- An environment won while your row is full: sell one to make room, or skip it.
+- Candle and Giant's Grave: their Ticket Pack opens right after the hand.
+- Wishing Well: pay 7 coins and add 1 of 3 gold cards to your deck, at once.
+- Mint: its free Purse Maker is used as soon as you buy it.
+- Ticket Packs from slot machines and Fortune Cookies open right away, also with empty piles. The tickets then work on the cards on the table.
+
+Removed:
+- The online room of VS.
