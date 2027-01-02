@@ -1,0 +1,25 @@
+Title: The Engine Room
+Date: 2027-01-02
+
+Added:
+- Flip again: a card's "Flipped" effect and its Use happen once more. Slimy cards, the Echo Cave and the Clock Goblin do it.
+- Slimy cards can be dragged to another place on the table.
+- Environments can have a Use button: Echo Cave, Theatre, Toll Bridge and the new Weigh House.
+- Curse Gate, a legendary environment: Curses add 0 to your Load, and +1 purple per Curse on the table. The Skeleton Key can open it.
+- Two curses, the Corpse and the Demon. The Swamp Medium brings them.
+
+Changed:
+- Omen Packs: your environments come down to the height of a hand, and the omens lie above them.
+- Burning: the plates on the card count twice. It still leaves Ashes.
+- The Soul always gives a legendary card, the Skeleton Key always a legendary environment.
+- Stronger or reworked: Swamp Medium, Night Owl, Trainer, Angry Mob, Hungry Pit, Grand Finale, Sunflower, Giant's Grave, Card Gallery, Twin Peaks, Giant, Mint, Statue, Peacock, Runaway Cart, Shark Harbour, Avalanche, Sharpener, Low Cave, Clock Goblin, Golden Toad and World Tree.
+- Each slot machine can be played once per round.
+- Tagalong can choose itself.
+- Scales is now an environment, the Weigh House.
+
+Fixed:
+- Ritual Dagger: environments you moved in the lower row count in the order you see there.
+
+Removed:
+- 22 cards: Glutton, Toadstool Farmer, Bean Field, Molting Goblin, Nine Lives, Woodcutter, Circus, Hunting Lodge, Band Leader, Coin Cannon, Haunted House, Storm Caller, Three Cups, Snob, Conductor, Last Stand, Powder Mine, Trophy Hall, Bottomless Purse, The Virus, Storm Witch and House of Cards.
+- The Electric and Greedy enchantments.
