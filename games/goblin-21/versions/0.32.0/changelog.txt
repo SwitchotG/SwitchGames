@@ -1,0 +1,15 @@
+Title: Sell Any Time
+Date: 2027-01-02
+
+Added:
+- Environments can be sold during a round too: click one, then the button with its price.
+- Pointing at the Load meter shows the number, such as 13 / 21.
+
+Changed:
+- Lazy Cat: an unused Use from an enchantment counts too, so Slimy and Frozen cards score again.
+- Ghost cards show 0 as their Weight. They still keep their chips.
+
+Fixed:
+- Slot machines: a Ticket Pack won while no card is left in the piles no longer stops the game. It waits in your next shop, free.
+- Fortune Cookie: it can be used when no other card is left in the piles. Its Ticket Pack then waits in your next shop, free.
+- Parrot: it also grows when a card grows in the shop, such as the Packrat.
