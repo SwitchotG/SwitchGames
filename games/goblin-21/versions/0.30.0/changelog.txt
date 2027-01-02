@@ -1,0 +1,30 @@
+Title: Play On
+Date: 2027-01-01
+
+Added:
+- Rooster Farm, a new hologram environment: +5 mult, and it and the environments to its left score before your cards
+
+Changed:
+- Clock Goblin scores your hand at once, and then you play on with the same cards
+- Old Cheese grows each time you discard it, in any way
+- Fortune Cookie opens a whole Ticket Pack
+- A lighter card shows its new Weight on a plate over its number
+- Chances such as "1 in 5" are green, and the numbers of Omens have their colours
+- Spyglass Hill always shows the top card of the draw pile
+- Snail House repeats the environment to its right, not the one on the far right
+- The Soul comes out of an Omen Pack as often as any other Omen
+- Coins have a yellow background in the texts of cards
+- All card texts follow one style, and the "Now" line shows its numbers on the colour of chips or mult
+- Theatre is now gold: in your last hand each round, every card scores again
+- Thief and War Drummer are drawn in full colour, like other cards of their rarity
+- Miser and Stone Yard count what you have when the hand scores
+
+Fixed:
+- The game froze after using a Strange Potion while its Enchantment fitted no card on the table
+- An environment that waited as a gift could be bought a second time
+- Several card texts that did not say exactly what the card does
+
+Removed:
+- Broken Door
+- Rotten Eggs
+- Fishing Hole
